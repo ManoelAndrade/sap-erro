@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base de Conhecimento SAP WT</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 2px 6px rgba(0,0,0,.15);
+}
+
+.container{
+    max-width:1200px;
+    margin:30px auto;
+    padding:20px;
+}
+
+.search-box{
+    margin-bottom:20px;
+}
+
+.search-box input{
+    width:100%;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.card{
+    background:#fff;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-2px);
+}
+
+.card h2{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+.card ul{
+    margin-left:20px;
+}
+
+.rules{
+    border-left:6px solid #ffc107;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#666;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Base de Conhecimento SAP WT</h1>
+    <p>Consulta rápida de erros e soluções</p>
+</header>
+
+<div class="container">
+
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Pesquisar erro, causa ou solução...">
+    </div>
+
+    <div class="card rules searchable">
+        <h2>Regras da Base</h2>
+        <ul>
+            <li>Responder exclusivamente com informações registradas na base.</li>
+            <li>Não inferir ou complementar informações.</li>
+            <li>Quando não houver correspondência: "Informação não encontrada na base de conhecimento. Entre em contato com o TI."</li>
+        </ul>
+    </div>
+
+    <div class="card searchable">
+        <h2>SAP perdeu contato com o banco de dados</h2>
+        <p><strong>Causa:</strong> Perda de comunicação com o banco.</p>
+        <p><strong>Solução:</strong> Reiniciar a base. Se o cadastro do PN ou Item for novo, salvar sem anexos e posteriormente anexá-los.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Desconto por linha</h2>
+        <p><strong>Solução:</strong> Abrir chamado solicitando ajuste no desconto por linha, informando a porcentagem desejada.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Coluna desapareceu</h2>
+        <p><strong>Solução:</strong> Abrir chamado com print completo, informando a base, a tela e a coluna ausente.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Erro de chave de acesso</h2>
+        <p><strong>Causa:</strong> Número incorreto, chave já utilizada ou NF emitida por outro CNPJ/filial.</p>
+        <p><strong>Solução:</strong> Validar novamente a sequência numérica e o CNPJ emissor.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Acesso bloqueado a site</h2>
+        <p><strong>Solução:</strong> Abrir chamado informando o endereço do site para liberação pelo TI.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Documento em fluxo de autorização</h2>
+        <p><strong>Solução:</strong> Abrir chamado com print completo para fechamento ou cancelamento.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Erro genérico</h2>
+        <p><strong>Solução:</strong> Abrir chamado explicando o ocorrido e anexar print completo do documento.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Projeto vencido</h2>
+        <p><strong>Solução:</strong> Atualizar a data do projeto ou remover o projeto vencido.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Add-on desatualizado</h2>
+        <p><strong>Solução:</strong> Abrir chamado solicitando atualização do add-on.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Limite de crédito</h2>
+        <p><strong>Solução:</strong> Contatar o financeiro informando código do cliente e valor do documento.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Dados incorretos no documento</h2>
+        <p><strong>Causa:</strong> Campo de usuário incorreto ou faltando informação.</p>
+        <p><strong>Solução:</strong> Revisar todas as abas. Persistindo, abrir chamado com print completo.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Sem adiantamento lançado</h2>
+        <p><strong>Causa:</strong> O Parceiro de Negócios não possui adiantamento registrado.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Erro ao abrir arquivo</h2>
+        <p><strong>Solução:</strong> Alterar o programa utilizado para abertura. O WPS costuma funcionar. Persistindo, abrir chamado.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Acesso a nova filial</h2>
+        <p><strong>Solução:</strong> Abrir chamado solicitando acesso e pedir autorização do gestor.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Chave de acesso já utilizada</h2>
+        <p><strong>Causa:</strong> A chave foi lançada anteriormente em outro documento fiscal.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Regra de distribuição</h2>
+        <p><strong>Solução:</strong> Verificar cadastro da regra informada e possível vencimento do contrato guarda-chuva.</p>
+    </div>
+
+    <div class="card searchable">
+        <h2>Erro de endereço do Parceiro de Negócios</h2>
+        <p><strong>Solução:</strong> Verificar dados faltantes e caracteres especiais no endereço cadastrado.</p>
+    </div>
+
+</div>
+
+<footer>
+    Base de Conhecimento SAP WT
+</footer>
+
+<script>
+const searchInput = document.getElementById('search');
+
+searchInput.addEventListener('keyup', function() {
+    const filter = this.value.toLowerCase();
+    const cards = document.querySelectorAll('.searchable');
+
+    cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+
+        if(text.includes(filter)){
+            card.style.display = '';
+        }else{
+            card.style.display = 'none';
+        }
+    });
+});
+</script>
+
+</body>
+</html>
